@@ -11,17 +11,17 @@
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT IS BINDING UNDER INTERSTELLAR CORPORATE LAW, SECTION 34-C, SUB-CLAUSE 7: “PROTECTION OF INTELLECTUAL, OPERATIONAL, AND BIOSECURITY ASSETS.”[/bold]
 ─────────────────────────────────────────
-[italic]By receipt, review, or implied knowledge of this document, the signatory enters into a perpetual and irrevocable non-disclosure agreement with NanoTrasen Interstellar. This agreement is effective immediately upon exposure and may only be voided by Central Command or an authorized corporate adjudicator.[/italic]
+[italic]By signing this document, the signatory enters into a perpetual and irrevocable non-disclosure agreement with Nanotrasen Interstellar. This agreement is effective immediately upon exposure and may only be voided by Central Command.[/italic]
 
 [head=3][bold]COVERED INFORMATION[/bold][/head]
-This agreement applies to all classified, restricted, proprietary, anomalous, biological, biohazardous, esoteric, or cognitively compromising data encountered during the course of NanoTrasen employment, including but not limited to:
+This agreement applies to all classified, restricted, proprietary, anomalous, biological, biohazardous, esoteric, or cognitively compromising data encountered during the course of Nanotrasen employment, including but not limited to:
 
-• Research logs, anomalous entity data, experiment outcomes  
-• Bluespace signatures, transit telemetry, void-event records
-• Personnel, medical, psychological, or disciplinary files  
-• Security protocols, armament inventories, and command-level directives  
-• Any information whose classification exceeds the signatory’s clearance  
-• Any material designated sensitive retroactively by the Corporation.  
+• Research logs, anomalous entity data, experiment outcomes.
+• Bluespace signatures, transit telemetry, void-event records.
+• Personnel, medical, psychological, or disciplinary files.
+• Security protocols, armament inventories, and command-level directives.
+• Any information whose classification exceeds the signatory’s clearance.
+• Any material designated sensitive retroactively by the Corporation.
 ─────────────────────────────────────────
 [head=3][bold]OBLIGATIONS OF THE SIGNATORY[/bold][/head]
 [bold]SUBJECT TO THIS AGREEMENT, THE SIGNATORY SHALL:[/bold]
@@ -33,16 +33,16 @@ This agreement applies to all classified, restricted, proprietary, anomalous, bi
 5. Submit to interviews, debriefings, or psychological scans as mandated by Corporate Security or Internal Stability Enforcement.
 ─────────────────────────────────────────
 [head=3][bold]ENFORCEMENT & CONSEQUENCES[/bold][/head]
-Violation of this agreement constitutes a Class-C Integrity Breach under the NanoTrasen Internal Stability Enforcement Charter and is subject to the full extent of corporate authority.
+Violation of this agreement constitutes a Class-C Integrity Breach under the Nanotrasen Internal Stability Enforcement Charter and is subject to the full extent of corporate authority.
 
 [bold]CONSEQUENCES MAY INCLUDE[/bold]:
 
-• Immediate termination of contract.
-• Permanent revocation of interstellar work eligibility.  
-• Civil, criminal, and financial liability.  
-• Indefinite detainment or containment procedures.  
-• Memory partitioning, cognitive restructuring, or involuntary compliance.  
-• Execution, with or without post-mortem data extraction authorization.  
+• Immediate termination of contract/
+• Permanent revocation of interstellar work eligibility.
+• Civil, criminal, and financial liability.
+• Indefinite detainment or containment procedures.
+• Memory partitioning, cognitive restructuring, or involuntary compliance.
+• Execution, with or without post-mortem data extraction authorization.
 
 [italic]The nature of what you know is not your concern.  
 The extent of your silence is our command.[/italic]

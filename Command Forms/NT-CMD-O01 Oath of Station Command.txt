@@ -1,0 +1,20 @@
+# NT-CMD-O01 Oath of Station Command
+[color=#0850a6]                            ╔══════════════════╗
+                            ║███░███░░░░██░░░░░║
+                            ║░██░████░░░██░░░░░║
+                            ║░░█░██░██░░██░█░░░║
+                            ║░░░░██░░██░██░██░░║
+                            ║░░░░██░░░████░███░║
+                            ╚══════════════════╝
+                           [bold]NANOTRASEN CORPORATION
+          OFFICE OF THE CAPTAIN - SPACE STATION 14[/color][/bold]
+──────────────────────────────────────────
+[bolditalic]I, NAME, do solemnly swear that I will bear true faith and allegiance to the Company, and to the Captain who holds this station in trust.
+
+I will protect my command and station against all enemies, both aboard and abroad.
+
+I will keep the Company's secrets as my own, and will zealously seek out and prosecute any who would expose them.
+
+I accept this commission, and will discharge the duties of my office faithfully, so long as I hold it.
+
+Glory to NanoTrasen.[/bolditalic]

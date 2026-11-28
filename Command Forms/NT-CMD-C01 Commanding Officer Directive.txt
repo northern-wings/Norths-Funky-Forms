@@ -1,0 +1,59 @@
+# NT-CMD-C01 Commanding Officer Directive
+[color=#0850a6]                            ╔══════════════════╗
+                            ║███░███░░░░██░░░░░║
+                            ║░██░████░░░██░░░░░║
+                            ║░░█░██░██░░██░█░░░║
+                            ║░░░░██░░██░██░██░░║
+                            ║░░░░██░░░████░███░║
+                            ╚══════════════════╝
+                           [bold]NANOTRASEN CORPORATION
+       STATION COMMAND AUTHORITY - SPACE STATION 14[/color][/bold]
+
+─────────────────────────────────────────
+[bold]THIS DOCUMENT SERVES AS A FORMAL DIRECTIVE, NOTICE, OR ORDER ISSUED BY THE STATION CAPTAIN TO A SPECIFIED DEPARTMENT, UNDER CORPORATE REGULATION 2-A “CHAIN-OF-COMMAND PRIMACY.”[/bold]
+
+[bold]THIS DOCUMENT IS INVALID WITHOUT STAMP AND SIGNATURE.[/bold]
+─────────────────────────────────────────
+[head=3][bold]DEPARTMENT ADDRESSED[/bold][/head]
+( ) Security 
+( ) Engineering
+( ) Medical
+( ) R&D  
+( ) Supply 
+( ) Service  
+( ) Command Subdivision  
+─────────────────────────────────────────
+[head=3][bold]NATURE OF COMMUNICATION[/bold][/head]
+( ) Operational Directive  
+( ) Performance Concern  
+( ) Behavioral / Conduct Notice  
+( ) Emergency Instruction  
+( ) Resource Allocation Order  
+( ) Mission / Objective Update  
+( ) Clarification of Existing Protocol  
+( ) Commendation / Positive Report  
+( ) Other: 
+─────────────────────────────────────────
+[head=3][bold]CAPTAIN’S MESSAGE[/bold][/head]
+
+
+─────────────────────────────────────────
+[head=3][bold]REQUIRED ACTIONS FOR THE DEPARTMENT[/bold][/head]
+[List all tasks, adjustments, or procedural changes required.]
+
+( ) Acknowledge receipt via comms  
+( ) Provide follow-up report  
+( ) Adjust staffing or assignments  
+( ) Cease prohibited activity  
+( ) Expedite requested task  
+( ) Increase oversight or security measures  
+( ) Implement temporary protocol restrictions  
+( ) Other action (specify below)
+─────────────────────────────────────────
+[head=3][bold]COMPLIANCE NOTICE[/bold][/head]
+[italic]Failure of a department or its head to comply with a Captain-issued directive constitutes a violation of Chain-of-Command Policy, and may result in disciplinary review, reassignment, or removal from duty.[/italic]
+
+[italic]All departmental personnel are expected to adhere to the contents of this communication without delay or reinterpretation. [/italic]
+
+─────────────────────────────────────────
+[italic][color=#aaaaaa]Filed under Corporate Record Policy 7-K. Unauthorized alteration, refusal, or destruction of this memorandum constitutes procedural misconduct.[/color][/italic]
