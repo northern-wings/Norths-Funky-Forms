@@ -20,7 +20,7 @@
 
 [bold]AREA / COMPARTMENT:[/bold]  
 [bold]DECK / COORDINATES (if known):[/bold]  
-────────────────────────────────────────
+─────────────────────────────────────────
 [head=3][bold]SECTION C - DAMAGE CLASSIFICATION[/bold][/head]
 [italic][color=#aaaaaa]Select multiple if needed.[/italic][/color]
 

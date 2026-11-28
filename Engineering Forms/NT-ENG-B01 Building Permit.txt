@@ -39,7 +39,7 @@
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION F - CHIEF ENGINEER AUTHORIZATION[/bold][/head]
+[head=3][bold]SECTION E - CHIEF ENGINEER AUTHORIZATION[/bold][/head]
 
 I have reviewed this request and the associated engineering assessment
 and authorize the described modification subject to station safety

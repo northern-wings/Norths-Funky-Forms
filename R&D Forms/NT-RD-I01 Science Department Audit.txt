@@ -1,0 +1,43 @@
+# NT-RD-I01 Science Department Audit
+                              [color=#5608a8] ╔══════════════════╗
+                               ║███░███░░░░██░░░░░║
+                               ║░██░████░░░██░░░░░║
+                               ║░░█░██░██░░██░█░░░║
+                               ║░░░░██░░██░██░██░░║
+                               ║░░░░██░░░████░███░║
+                               ╚══════════════════╝
+                             [bold]NANOTRASEN CORPORATION
+                    RESEARCH DIVISION - SPACE STATION 14[/bold][/color]
+─────────────────────────────────────────
+[bold]THIS DOCUMENT SERVES AS AN INSPECTION OF SCIENCE DEPARTMENT OPERATIONS, FOR INTERNAL USE.[/bold]
+─────────────────────────────────────────
+[head=3][bold]SECTION A: INSPECTOR DETAILS[/bold][/head]
+[bold]INSPECTING PERSONNEL:[/bold]
+[bold]POSITION:[/bold]
+[bold]TIME OF INSPECTION:[/bold]
+─────────────────────────────────────────
+[head=3][bold]SECTION B: SPOT CHECK[/bold][/head]
+[italic]Note any items that do not apply as N/A.[/italic]
+( ) Department clean and well-lit?
+( ) Front desk staffed and orders being taken?
+( ) Artifacts stored in containment units?
+( ) Anomalies generated only with RD approval?
+( ) Anomalies logged and filed properly?
+( ) Station-wide destruction artifacts destroyed?
+( ) Used test animals delivered to the Chef?
+( ) Cyborgs functional and following their laws?
+( ) At least one positronic brain active?
+( ) Freeform law board secured?
+
+[bold]NOTES:[/bold]
+─────────────────────────────────────────
+[head=3][bold]SECTION C: CORRECTIVE ACTIONS[/bold][/head]
+[italic]Write here, if applicable.[/italic]
+
+[bold]FOLLOW-UP REQD:[/bold] ( ) YES  ( ) NO
+─────────────────────────────────────────
+[italic][color=#aaaaaa]Filed pursuant to Corporate Oversight Directive 4-Q. This record reflects conditions observed at the time of inspection only and does not constitute a comprehensive audit of departmental operations.
+
+Retain on file per Nanotrasen Records Retention Policy 9-C.[/color][/italic]
+
+                                           [bold]- SIGN BELOW -[/bold]
