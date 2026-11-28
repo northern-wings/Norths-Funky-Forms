@@ -11,7 +11,7 @@
 ─────────────────────────────────────────
 [bold]THIS FORM IS USED TO REPORT WORKPLACE ISSUES, CONFLICTS, OR CONDUCT CONCERNS. ALL REPORTS WILL BE REVIEWED BY PERSONNEL AND HANDLED ACCORDING TO POLICY.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – REPORTING CREW MEMBER[/bold][/head]
+[head=3][bold]SECTION A - REPORTING CREW MEMBER[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
@@ -20,7 +20,7 @@
 ( ) REPORTING ON OWN BEHALF  
 ( ) REPORTING ON BEHALF OF ANOTHER  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – NATURE OF GRIEVANCE[/bold][/head]
+[head=3][bold]SECTION B - NATURE OF GRIEVANCE[/bold][/head]
 [italic][color=#aaaaaa]Check all that apply.[/color][/italic]
 
 ( ) WORKPLACE CONFLICT  
@@ -30,17 +30,17 @@
 ( ) POLICY VIOLATION  
 ( ) OTHER / UNSPECIFIED  
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – INDIVIDUAL(S) INVOLVED[/bold][/head]
+[head=3][bold]SECTION C - INDIVIDUAL(S) INVOLVED[/bold][/head]
 
 [bold]NAME(S) AND ROLE(S):[/bold]  
 [bullet]
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – DESCRIPTION OF INCIDENT[/bold][/head]
+[head=3][bold]SECTION D - DESCRIPTION OF INCIDENT[/bold][/head]
 [italic][color=#aaaaaa]Provide a factual account. Avoid speculation.[/color][/italic]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION E – WITNESSES (IF ANY)[/bold][/head]
+[head=3][bold]SECTION E - WITNESSES (IF ANY)[/bold][/head]
 [bullet]
 ─────────────────────────────────────────
 [color=#aaaaaa][italic]False or malicious reports may result in disciplinary action. Personnel investigations follow NanoTrasen corporate procedure.[/italic][/color]

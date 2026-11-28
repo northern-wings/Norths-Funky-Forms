@@ -11,13 +11,13 @@
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT INITIATES A FORMAL REVIEW OF MEDICAL PRACTICE, ETHICAL CONDUCT, OR REGULATORY COMPLIANCE. SUBMISSION OF THIS REQUEST MAY RESULT IN AUDIT, SANCTION, OR REVOCATION OF AUTHORIZATION.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – SUBJECT OF REVIEW[/bold][/head]
+[head=3][bold]SECTION A - SUBJECT OF REVIEW[/bold][/head]
 
 [bold]NAME[/bold]  
 [bold]POSITION  DEPARTMENT[/bold]  
 [bold]MEDICAL AUTHORIZATION HELD[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – NATURE OF CONCERN[/bold][/head]
+[head=3][bold]SECTION B - NATURE OF CONCERN[/bold][/head]
 [italic][color=#aaaaaa]Select all that apply.[/color][/italic]
 
 ( ) VIOLATION OF MEDICAL ETHICS  
@@ -28,12 +28,12 @@
 ( ) REGULATORY OR CORPORATE NON-COMPLIANCE  
 ( ) OTHER (specify)
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – DESCRIPTION OF INCIDENT OR PRACTICE[/bold][/head]
+[head=3][bold]SECTION C - DESCRIPTION OF INCIDENT OR PRACTICE[/bold][/head]
 [italic][color=#aaaaaa]Provide a factual description of the actions or circumstances prompting this review. Avoid speculation or emotional language.[/color][/italic]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – IMMEDIATE RISK ASSESSMENT[/bold][/head]
+[head=3][bold]SECTION D - IMMEDIATE RISK ASSESSMENT[/bold][/head]
 
 [bold]RISK TO CREW OR OPERATIONS[/bold]  
 ( ) NONE IDENTIFIED  

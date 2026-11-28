@@ -11,13 +11,13 @@
 ─────────────────────────────────────────
 [bold]THIS FORM IS USED TO REQUEST NON-EMERGENCY MEDICAL SERVICES. EMERGENCIES SHOULD BE REPORTED DIRECTLY TO MEDICAL PERSONNEL.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – REQUESTING INDIVIDUAL[/bold][/head]
+[head=3][bold]SECTION A - REQUESTING INDIVIDUAL[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB DEPARTMENT:[/bold]  
 [bold]CURRENT LOCATION:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – REQUESTED SERVICE[/bold]/[/head]
+[head=3][bold]SECTION B - REQUESTED SERVICE[/bold]/[/head]
 [italic][color=#aaaaaa]Check the primary reason for this request.[/color][/italic]
 
 ( ) MEDICAL EXAMINATION  CHECKUP  
@@ -28,16 +28,16 @@
 ( ) MENTAL HEALTH CONSULTATION  
 ( ) OTHER (specify)
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – BRIEF DESCRIPTION[/bold][/head]
+[head=3][bold]SECTION C - BRIEF DESCRIPTION[/bold][/head]
 [italic][color=#aaaaaa]Optional. Please keep concise.[/color][/italic]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – URGENCY (REQUESTER ASSESSMENT)[/bold][/head]
+[head=3][bold]SECTION D - URGENCY (REQUESTER ASSESSMENT)[/bold][/head]
 
-( ) ROUTINE – When available  
-( ) PRIORITY – Ongoing discomfort or limitation  
-( ) TIME-SENSITIVE – Please advise
+( ) ROUTINE - When available  
+( ) PRIORITY - Ongoing discomfort or limitation  
+( ) TIME-SENSITIVE - Please advise
 ─────────────────────────────────────────
 [color=#aaaaaa][italic]Submission of this form does not guarantee treatment priority or approval. All services are subject to medical department policy and staff availability.[/italic][/color]
 

@@ -11,7 +11,7 @@
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT CERTIFIES A CREW MEMBER’S MEDICAL FITNESS FOR RETURN TO ASSIGNED DUTIES, SUBJECT TO ANY LISTED RESTRICTIONS.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – PATIENT INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - PATIENT INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / DEPARTMENT:[/bold]  
@@ -20,13 +20,13 @@
 [bold]RECENT CONDITION OR INCIDENT:[/bold]  
 [italic]Brief description (injury, illness, surgery, cloning, etc.).[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – MEDICAL DETERMINATION[/bold][/head]
+[head=3][bold]SECTION B - MEDICAL DETERMINATION[/bold][/head]
 
 [italic][color=#aaaaaa]Indicate current fitness for duty.[/color][/italic]
 
-( ) CLEARED – Full return to duty  
+( ) CLEARED - Full return to duty  
 ( ) CLEARED WITH RESTRICTIONS  
-( ) NOT CLEARED – Further treatment required  
+( ) NOT CLEARED - Further treatment required  
 
 [bold]RESTRICTIONS (if any):[/bold]  
 ( ) NO EVA  

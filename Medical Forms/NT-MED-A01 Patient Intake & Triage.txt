@@ -11,7 +11,7 @@
 ─────────────────────────────────────────
 [bold]THIS FORM IS INTENDED TO QUICKLY IDENTIFY PATIENT NEEDS AND PRIORITIZE MEDICAL CARE. MEDICAL STAFF WILL COMPLETE ALL DIAGNOSIS AND TREATMENT DECISIONS.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – PATIENT INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - PATIENT INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
@@ -20,7 +20,7 @@
 ( ) SELF-REPORTED  
 ( ) BROUGHT IN BY OTHERS  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – CURRENT CONDITION[/bold][/head]
+[head=3][bold]SECTION B - CURRENT CONDITION[/bold][/head]
 [italic][color=#aaaaaa]Check all that apply.[/color][/italic]
 
 ( ) BLEEDING  
@@ -33,7 +33,7 @@
 ( ) PAIN (GENERAL)  
 ( ) UNKNOWN / UNSURE
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – CAUSE OF INJURY[/bold][/head]
+[head=3][bold]SECTION C - CAUSE OF INJURY[/bold][/head]
 [italic][color=#aaaaaa]Best guess only.[/color][/italic]
 
 ( ) WORKPLACE ACCIDENT  
@@ -43,13 +43,13 @@
 ( ) MEDICAL EMERGENCY  
 ( ) UNKNOWN
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – URGENCY (PATIENT ASSESSMENT)[/bold][/head]
+[head=3][bold]SECTION D - URGENCY (PATIENT ASSESSMENT)[/bold][/head]
 
-( ) ROUTINE – Can wait  
-( ) URGENT – Pain or worsening condition  
-( ) CRITICAL – Immediate treatment needed  
+( ) ROUTINE - Can wait  
+( ) URGENT - Pain or worsening condition  
+( ) CRITICAL - Immediate treatment needed  
 ─────────────────────────────────────────
-[head=3][bold]SECTION E – CONSENT[/bold][/head]
+[head=3][bold]SECTION E - CONSENT[/bold][/head]
 
 I consent to Medical personnel examining and treating me as required.
 

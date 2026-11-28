@@ -13,13 +13,13 @@
 
 [italic][color=#aaaaaa]Access to medical records is granted solely at the discretion of the medical department. Requests for psychological, cloning, implant, or full medical files require approval by Chief Medical Officer departmental stamp.[/color][/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – REQUESTING PARTY[/bold][/head]
+[head=3][bold]SECTION A - REQUESTING PARTY[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]POSITION / DEPARTMENT:[/bold]  
 [bold]CLEARANCE OR AUTHORITY BASIS:[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – SUBJECT OF RECORDS[/bold][/head]
+[head=3][bold]SECTION B - SUBJECT OF RECORDS[/bold][/head]
 
 [bold]SUBJECT NAME[/bold]  
 [bold]JOB  DEPARTMENT[/bold]  
@@ -27,7 +27,7 @@
 ( ) SELF-REQUEST  
 ( ) THIRD-PARTY REQUEST
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – SCOPE OF ACCESS REQUESTED[/bold][/head]
+[head=3][bold]SECTION C - SCOPE OF ACCESS REQUESTED[/bold][/head]
 [italic][color=#aaaaaa]Select only what is required.[/color][/italic]
 
 ( ) GENERAL MEDICAL HISTORY  
@@ -38,7 +38,7 @@
 ( ) TOXICOLOGY  CHEMICAL EXPOSURE  
 ( ) FULL MEDICAL FILE  
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – PURPOSE OF REQUEST[/bold][/head]
+[head=3][bold]SECTION D - PURPOSE OF REQUEST[/bold][/head]
 
 ( ) OPERATIONAL NECESSITY  
 ( ) COMMAND OVERSIGHT  
@@ -50,7 +50,7 @@
 [italic]Brief justification (required)[/italic]  
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION E – AUTHORIZATION & CONSENT[/bold][/head]
+[head=3][bold]SECTION E - AUTHORIZATION & CONSENT[/bold][/head]
 [italic][color=#aaaaaa]Unauthorized access or disclosure of medical records constitutes a violation of Nanotrasen privacy and compliance policies.[/color][/italic]
 
 ( ) SUBJECT CONSENT ATTACHED  

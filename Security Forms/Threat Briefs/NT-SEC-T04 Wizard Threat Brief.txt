@@ -9,7 +9,7 @@
                            [bold]NANOTRASEN CORPORATION
                SECURITY DEPARTMENT - SPACE STATION 14[/color][/bold]
 ─────────────────────────────────────────
-[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 – EYES ONLY[/color][/bold]
+[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 - EYES ONLY[/color][/bold]
 ─────────────────────────────────────────
 [head=3][bold]THREAT OVERVIEW[/bold][/head]
 Wizards are spellcasters affiliated with the Wizard Federation, an organization with unclear motives and inconsistent behavior. Individual wizards range from benign wanderers to catastrophic threats capable of mass destruction. Their abilities vary widely, but all wizards possess the potential to inflict severe structural, biological, or temporal damage to the station.
@@ -38,7 +38,7 @@ Wizards are not inherently hostile; however, their presence alone constitutes po
 [bold]Summoning[/bold]  
 [bullet] Capable of summoning hostile creatures, constructs, or environmental hazards.
 
-[bold]Self‑Augmentation[/bold]  
+[bold]Self-Augmentation[/bold]  
 [bullet] May enhance their own durability, speed, or offensive power through arcane means.
 
 [bold]Spatial Manipulation[/bold]  
@@ -48,14 +48,14 @@ Wizards are not inherently hostile; however, their presence alone constitutes po
 [bullet] Staves, wands, scrolls, and artifacts with unpredictable effects.
 ─────────────────────────────────────────
 [head=3][bold]RECOMMENDED RESPONSE[/bold][/head]
-[bullet] Attempt peaceful contact if the wizard is non‑hostile; maintain caution.  
+[bullet] Attempt peaceful contact if the wizard is non-hostile; maintain caution.  
 [bullet] Monitor their movements and restrict access to critical systems.  
 [bullet] Prepare for rapid escalation; keep a response team on standby.  
-[bullet] Use ranged weapons and avoid close‑quarters engagement.  
+[bullet] Use ranged weapons and avoid close-quarters engagement.  
 [bullet] Prioritize containment over elimination.
 [bullet] Evacuate civilians from areas affected by anomalous activity.
 ─────────────────────────────────────────
 [head=3][bold]AUTHORIZED EQUIPMENT[/bold][/head]
 [bullet] Lethal weaponry.  
-[bullet] Portable flashers and crowd‑control equipment.  
+[bullet] Portable flashers and crowd-control equipment.  
 [bullet] Hazard gear for anomalous environments.

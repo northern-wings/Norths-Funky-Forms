@@ -11,20 +11,20 @@
 ─────────────────────────────────────────
 [bold]THIS FORM IS USED TO REQUEST THE ISSUANCE OF A NEW OR REPLACEMENT PERSONAL DATA ASSISTANT (PDA). ALL REQUESTS ARE SUBJECT TO PERSONNEL AND SECURITY REVIEW.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – CREW MEMBER INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - CREW MEMBER INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – REQUEST TYPE[/bold][/head]
+[head=3][bold]SECTION B - REQUEST TYPE[/bold][/head]
 [italic][color=#aaaaaa]Select one.[/color][/italic]
 
 ( ) INITIAL PDA ISSUANCE  
 ( ) LOST PDA REPLACEMENT  
 ( ) ADMINISTRATIVE REPLACEMENT  
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – PREVIOUS PDA STATUS[/bold][/head]
+[head=3][bold]SECTION C - PREVIOUS PDA STATUS[/bold][/head]
 
 ( ) PDA LOST  
 ( ) PDA CONFISCATED / DESTROYED  
@@ -33,7 +33,7 @@
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – ACCESS REQUIREMENTS[/bold][/head]
+[head=3][bold]SECTION D - ACCESS REQUIREMENTS[/bold][/head]
 [italic][color=#aaaaaa]Access granted will match current job role unless otherwise approved.[/color][/italic]
 
 ( ) STANDARD JOB ACCESS ONLY  

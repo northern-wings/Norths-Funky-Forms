@@ -11,18 +11,18 @@
 ─────────────────────────────────────────
 [bold]THIS FORM IS USED TO FORMALLY REQUEST THAT A CREW MEMBER’S STATEMENTS, CONCERNS, OR ASSERTIONS BE AFFORDED SERIOUS CONSIDERATION.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – CREW MEMBER INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - CREW MEMBER INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – MATTER REQUIRING SERIOUS CONSIDERATION[/bold][/head]
+[head=3][bold]SECTION B - MATTER REQUIRING SERIOUS CONSIDERATION[/bold][/head]
 [italic][color=#aaaaaa]Briefly describe the situation, concern, or warning.[/color][/italic]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – PREVIOUS RECEPTION[/bold][/head]
+[head=3][bold]SECTION C - PREVIOUS RECEPTION[/bold][/head]
 
 The matter described above has previously been met with:
 
@@ -32,7 +32,7 @@ The matter described above has previously been met with:
 ( ) NON-COMMITTAL ACKNOWLEDGEMENT  
 ( ) “RELAX”  
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – STATEMENT OF INTENT[/bold][/head]
+[head=3][bold]SECTION D - STATEMENT OF INTENT[/bold][/head]
 [color=#aaaaaa][italic]I affirm that this request is made in good faith and that the matter described is not a joke, exaggeration, or attempt at humor.[/italic][/color]
 
 ( ) AFFIRMED  

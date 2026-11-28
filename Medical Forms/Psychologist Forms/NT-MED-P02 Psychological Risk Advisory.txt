@@ -11,12 +11,12 @@
 ─────────────────────────────────────────
 [bold]THIS ADVISORY COMMUNICATES A PROFESSIONAL PSYCHOLOGICAL RISK ASSESSMENT TO MEDICAL OR COMMAND AUTHORITY.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – SUBJECT INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - SUBJECT INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]POSITION / DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – IDENTIFIED RISK FACTORS[/bold][/head]
+[head=3][bold]SECTION B - IDENTIFIED RISK FACTORS[/bold][/head]
 
 ( ) ACUTE STRESS RESPONSE  
 ( ) DELUSIONAL OR DISORGANIZED THINKING  
@@ -26,12 +26,12 @@
 ( ) RISK TO OTHERS  
 ( ) UNKNOWN OR ESCALATING
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – ASSESSMENT SUMMARY[/bold][/head]
+[head=3][bold]SECTION C - ASSESSMENT SUMMARY[/bold][/head]
 [italic][color=#aaaaaa]Professional judgment required.[/color][/italic]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – ADVISORY RECOMMENDATION[/bold][/head]
+[head=3][bold]SECTION D - ADVISORY RECOMMENDATION[/bold][/head]
 
 ( ) NO RESTRICTIONS RECOMMENDED  
 ( ) TEMPORARY DUTY RESTRICTIONS  

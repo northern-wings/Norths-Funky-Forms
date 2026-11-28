@@ -11,13 +11,13 @@
 ─────────────────────────────────────────
 [bold]THIS FORM DESIGNATES A TEMPORARY DEPARTMENT HEAD WHEN NO PERMANENT HEAD IS AVAILABLE TO FULFILL DUTIES.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – APPOINTEE INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - APPOINTEE INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]CURRENT JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – ACTING POSITION[/bold][/head]
+[head=3][bold]SECTION B - ACTING POSITION[/bold][/head]
 
 [bold]ACTING HEAD ROLE:[/bold]  
 [bold]REASON FOR APPOINTMENT:[/bold]  
@@ -26,7 +26,7 @@
 ( ) HEAD INCAPACITATED  
 ( ) POSITION VACANT
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – DURATION[/bold][/head]
+[head=3][bold]SECTION C - DURATION[/bold][/head]
 
 ( ) UNTIL RELIEVED  
 ( ) UNTIL PERMANENT HEAD RETURNS  

@@ -11,13 +11,13 @@
 ─────────────────────────────────────────
 [bold]THIS FORM RECOGNIZES EXEMPLARY PERFORMANCE OR CONDUCT BY CREW MEMBERS.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – COMMENDED CREW MEMBER[/bold][/head]
+[head=3][bold]SECTION A - COMMENDED CREW MEMBER[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – BASIS FOR COMMENDATION[/bold][/head]
+[head=3][bold]SECTION B - BASIS FOR COMMENDATION[/bold][/head]
 
 ( ) OUTSTANDING PERFORMANCE  
 ( ) INITIATIVE BEYOND DUTY  

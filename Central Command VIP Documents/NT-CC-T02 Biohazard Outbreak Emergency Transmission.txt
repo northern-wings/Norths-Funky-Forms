@@ -15,8 +15,8 @@
 [bold]TIME SENT:[/bold]
 
 [bold]PRIORITY LEVEL:[/bold]  
-[color=#cb0000][bold]OMEGA-LEVEL — MAXIMUM PRIORITY  
-(BIOHAZARD OUTBREAK — IMMEDIATE CENTRAL COMMAND ACTION REQUIRED)[/bold][/color]
+[color=#cb0000][bold]OMEGA-LEVEL - MAXIMUM PRIORITY  
+(BIOHAZARD OUTBREAK - IMMEDIATE CENTRAL COMMAND ACTION REQUIRED)[/bold][/color]
 ─────────────────────────────────────────
 [head=3][bold]SECTION B: THREAT DECLARATION[/bold][/head]
 [bold]CONFIRMED THREAT TYPE:[/bold]  

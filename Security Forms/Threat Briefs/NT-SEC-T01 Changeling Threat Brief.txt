@@ -9,10 +9,10 @@
                            [bold]NANOTRASEN CORPORATION
                SECURITY DEPARTMENT - SPACE STATION 14[/color][/bold]
 ─────────────────────────────────────────
-[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 – EYES ONLY[/color][/bold]
+[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 - EYES ONLY[/color][/bold]
 ─────────────────────────────────────────
 [head=3][bold]THREAT OVERVIEW[/bold][/head]
-A Changeling is a xenoform infiltrator capable of full biometric mimicry, including voice, appearance, and limited memory replication. These entities operate independently of known Syndicate command structures and exhibit adaptive, survival‑driven behavior. Their objectives remain unclear; observed patterns suggest infiltration, study, and potential hive‑linked activity. They are NOT crew, and are not permitted trials.
+A Changeling is a xenoform infiltrator capable of full biometric mimicry, including voice, appearance, and limited memory replication. These entities operate independently of known Syndicate command structures and exhibit adaptive, survival-driven behavior. Their objectives remain unclear; observed patterns suggest infiltration, study, and potential hive-linked activity. They are NOT crew, and are not permitted trials.
 ─────────────────────────────────────────
 [head=3][bold]IDENTIFICATION MARKERS[/bold][/head]
 • Sudden behavioral drift or personality inconsistencies.
@@ -31,7 +31,7 @@ A Changeling is a xenoform infiltrator capable of full biometric mimicry, includ
 • Extreme regenerative capability; resilient to standard weapons.
 • Biological weaponry (stingers, bone blades, chemical secretions). 
 • Ability to impersonate personnel without leaving a corpse.
-• Potential hive‑linked intelligence sharing.
+• Potential hive-linked intelligence sharing.
 ─────────────────────────────────────────
 [head=3][bold]RECOMMENDED RESPONSE[/bold][/head]
 • Isolate individuals showing cognitive drift or abnormal resilience.

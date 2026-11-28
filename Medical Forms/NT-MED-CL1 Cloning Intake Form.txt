@@ -11,7 +11,7 @@
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT RECORDS THE CLONING OF A CREW MEMBER AND INITIATES REQUIRED POST-CLONING MEDICAL AND PSYCHOLOGICAL FOLLOW-UP IN ACCORDANCE WITH CORPORATE CONTINUITY POLICY.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – PRIOR IDENTITY RECORD[/bold][/head]
+[head=3][bold]SECTION A - PRIOR IDENTITY RECORD[/bold][/head]
 
 [bold]NAME (PRIOR BODY):[/bold]  
 [bold]JOB  DEPARTMENT:[/bold]  
@@ -20,7 +20,7 @@
 [bold]TIME OF DEATH:[/bold]  
 [bold]CAUSE OF DEATH (if known):[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – CLONING DETAILS[/bold][/head]
+[head=3][bold]SECTION B - CLONING DETAILS[/bold][/head]
 
 [bold]TIME OF CLONING:[/bold]  
 
@@ -31,7 +31,7 @@
 
 [bold]CLONE POD OPERATOR[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – IMMEDIATE POST-CLONING STATUS[/bold][/head]
+[head=3][bold]SECTION C - IMMEDIATE POST-CLONING STATUS[/bold][/head]
 
 [bold]PHYSICAL CONDITION:[/bold]  
 ( ) STABLE  
@@ -48,7 +48,7 @@
 ( ) PARTIAL  
 ( ) FRAGMENTED  
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – RESTRICTIONS & REQUIRED FOLLOW-UP[/bold][/head]
+[head=3][bold]SECTION D - RESTRICTIONS & REQUIRED FOLLOW-UP[/bold][/head]
 
 [bold]MANDATORY ACTIONS:[/bold]  
 [italic][color=#aaaaaa]Psychological evaluation is mandatory for all cloned personnel
@@ -56,7 +56,7 @@ prior to clearance for unrestricted duty.[/color][/italic]
 
 [italic][color=#aaaaaa]Cloned personnel are expressly prohibited from viewing, interacting with, or being informed of the location or condition of their prior body. Exposure is classified as a cognitohazard and may result in psychological destabilization. Requests for exception are not authorized.[/color][/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION E – TEMPORARY DUTY STATUS[/bold][/head]
+[head=3][bold]SECTION E - TEMPORARY DUTY STATUS[/bold][/head]
 
 ( ) RETURN TO DUTY PENDING CLEARANCE  
 ( ) RESTRICTED DUTY  

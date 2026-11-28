@@ -11,18 +11,18 @@
 ─────────────────────────────────────────
 [bold]THIS FORM DOCUMENTS VOLUNTARY RESIGNATION OR STEPPING DOWN FROM A POSITION.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – CREW MEMBER[/bold][/head]
+[head=3][bold]SECTION A - CREW MEMBER[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – RESIGNATION DETAILS[/bold][/head]
+[head=3][bold]SECTION B - RESIGNATION DETAILS[/bold][/head]
 
 ( ) RESIGNING POSITION ONLY  
 ( ) RESIGNING EMPLOYMENT  
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – OPTIONAL STATEMENT[/bold][/head]
+[head=3][bold]SECTION C - OPTIONAL STATEMENT[/bold][/head]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
