@@ -9,7 +9,7 @@
                            [bold]NANOTRASEN MEDICAL DIVISION
             PARAMEDICAL RESPONSE & EXTRACTION UNIT[/bold][/color]
 ─────────────────────────────────────────
-[bold]THIS FORM DOCUMENTS PRE‑HOSPITAL CARE PROVIDED BY EMERGENCY MEDICAL STAFF.[/bold]
+[bold]THIS FORM DOCUMENTS PRE-HOSPITAL CARE PROVIDED BY EMERGENCY MEDICAL STAFF.[/bold]
 ─────────────────────────────────────────
 [head=3][bold]PATIENT DETAILS[/bold][/head]
 [bold]NAME:[/bold] 

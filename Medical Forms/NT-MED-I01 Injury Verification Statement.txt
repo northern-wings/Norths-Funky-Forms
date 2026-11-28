@@ -11,13 +11,13 @@
 ─────────────────────────────────────────
 [bold]THIS STATEMENT DOCUMENTS OBSERVED INJURIES FOR SECURITY REVIEW. NO DETERMINATION OF FAULT, INTENT, OR LEGAL STATUS IS MADE HEREIN.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – SUBJECT INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - SUBJECT INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB DEPARTMENT:[/bold]  
 [bold]TIME EXAMINED:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – OBSERVED INJURIES[/bold][/head]
+[head=3][bold]SECTION B - OBSERVED INJURIES[/bold][/head]
 [italic][color=#aaaaaa]Based solely on medical examination.[/color][/italic]
 
 ( ) BLUNT FORCE TRAUMA  
@@ -32,7 +32,7 @@
 [italic]Brief description (optional)[/italic]  
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – MEDICAL ASSESSMENT[/bold][/head]
+[head=3][bold]SECTION C - MEDICAL ASSESSMENT[/bold][/head]
 
 [bold]INJURY SEVERITY[/bold]  
 ( ) MINOR  
@@ -46,7 +46,7 @@
 ( ) CONSISTENT WITH HOSTILE FORCE  
 ( ) INDETERMINATE  
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – EVIDENTIARY NOTES[/bold][/head]
+[head=3][bold]SECTION D - EVIDENTIARY NOTES[/bold][/head]
 [italic][color=#aaaaaa]Note visible indicators only. Do not speculate.[/color][/italic]
 
 ( ) CLOTHING DAMAGE OBSERVED  

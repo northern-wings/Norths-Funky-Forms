@@ -11,12 +11,12 @@
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT FORMALLY REQUESTS MEDICAL REVIEW FOR A PSYCHOLOGICAL HOLD OR RESTRICTIVE INTERVENTION.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – SUBJECT INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - SUBJECT INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]POSITION / DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – BASIS FOR RECOMMENDATION[/bold][/head]
+[head=3][bold]SECTION B - BASIS FOR RECOMMENDATION[/bold][/head]
 
 ( ) IMMINENT PSYCHOLOGICAL DESTABILIZATION  
 ( ) LOSS OF DECISION-MAKING CAPACITY  
@@ -24,7 +24,7 @@
 ( ) RISK TO CREW  
 ( ) POST-CLONING INSTABILITY  
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – SUPPORTING OBSERVATIONS[/bold][/head]
+[head=3][bold]SECTION C - SUPPORTING OBSERVATIONS[/bold][/head]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────

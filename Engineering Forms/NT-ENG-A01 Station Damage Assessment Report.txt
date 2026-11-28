@@ -11,17 +11,17 @@
 ─────────────────────────────────────────
 [bold]THIS FORM IS USED TO DOCUMENT DAMAGE TO STATION STRUCTURE, SYSTEMS, OR INFRASTRUCTURE.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – REPORTING PERSONNEL[/bold][/head]
+[head=3][bold]SECTION A - REPORTING PERSONNEL[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – AFFECTED LOCATION[/bold][/head]
+[head=3][bold]SECTION B - AFFECTED LOCATION[/bold][/head]
 
 [bold]AREA / COMPARTMENT:[/bold]  
 [bold]DECK / COORDINATES (if known):[/bold]  
 ────────────────────────────────────────
-[head=3][bold]SECTION C – DAMAGE CLASSIFICATION[/bold][/head]
+[head=3][bold]SECTION C - DAMAGE CLASSIFICATION[/bold][/head]
 [italic][color=#aaaaaa]Select multiple if needed.[/italic][/color]
 
 ( ) STRUCTURAL BREACH / FRAME COMPROMISE  
@@ -29,16 +29,16 @@
 ( ) PRIMARY / AUXILIARY POWER DAMAGE  
 ( ) FIRE, HEAT, OR ELECTRICAL DAMAGE  
 ( ) FLOODING / PRESSURIZED LEAK  
-( ) MULTI‑SYSTEM FAILURE    
+( ) MULTI-SYSTEM FAILURE    
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – OPERATIONAL IMPACT[/bold][/head]
+[head=3][bold]SECTION D - OPERATIONAL IMPACT[/bold][/head]
 
-( ) LEVEL I – COSMETIC / FUNCTIONAL  
-( ) LEVEL II – DEGRADED PERFORMANCE  
-( ) LEVEL III – NON‑OPERATIONAL  
-( ) LEVEL IV – ESCALATING / CASCADE RISK   
+( ) LEVEL I - COSMETIC / FUNCTIONAL  
+( ) LEVEL II - DEGRADED PERFORMANCE  
+( ) LEVEL III - NON-OPERATIONAL  
+( ) LEVEL IV - ESCALATING / CASCADE RISK   
 ─────────────────────────────────────────
-[head=3][bold]SECTION E – NOTES[/bold][/head]
+[head=3][bold]SECTION E - NOTES[/bold][/head]
 [italic][color=#aaaaaa]Include observed cause, spread risk, or containment status.[/color][/italic]
 
 [italic]Write here.[/italic]

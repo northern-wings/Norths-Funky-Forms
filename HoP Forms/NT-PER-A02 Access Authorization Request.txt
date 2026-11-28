@@ -11,13 +11,13 @@
 ─────────────────────────────────────────
 [bold]THIS FORM IS USED TO REQUEST ADDITIONAL ACCESS TO RESTRICTED AREAS. ALL REQUESTS ARE SUBJECT TO PERSONNEL REVIEW AND SECURITY APPROVAL.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – CREW MEMBER INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - CREW MEMBER INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – REQUESTED ACCESS[/bold][/head]
+[head=3][bold]SECTION B - REQUESTED ACCESS[/bold][/head]
 [italic][color=#aaaaaa]Check all that apply.[/color][/italic]
 
 ( ) ENGINEERING
@@ -32,14 +32,14 @@
 ( ) AI CORE / SATELLITES  
 ( ) OTHER (SPECIFY): ______________________
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – ACCESS LEVEL[/bold][/head]
+[head=3][bold]SECTION C - ACCESS LEVEL[/bold][/head]
 [italic][color=#aaaaaa]Choose one.[/color][/italic]
 
 ( ) STANDARD DEPARTMENT ACCESS  
 ( ) EXTENDED DEPARTMENT ACCESS  
 ( ) TEMPORARY EMERGENCY ACCESS  
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – OPERATIONAL JUSTIFICATION[/bold][/head]
+[head=3][bold]SECTION D - OPERATIONAL JUSTIFICATION[/bold][/head]
 [italic][color=#aaaaaa]Explain the operational need for expanded access.[/color][/italic]
 
 [italic]Write here.[/italic]

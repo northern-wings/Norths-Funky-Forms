@@ -15,7 +15,7 @@
 [bold]CASE CONTEXT:[/bold]
 [italic]Describe the incident, evidence, or behavior that lead to this report. State only the facts.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]LEADS & FOLLOW‑UPS[/bold][/head]
+[head=3][bold]LEADS & FOLLOW-UPS[/bold][/head]
 [italic]People to talk to, rooms to check, items to scan, timelines to confirm, evidence to retrieve.[/italic]
 ─────────────────────────────────────────
 [head=3][bold]EARLY THOUGHTS / WORKING THEORY[/bold][/head]

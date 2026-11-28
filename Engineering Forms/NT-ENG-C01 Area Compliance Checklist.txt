@@ -18,22 +18,22 @@
 ─────────────────────────────────────────
 [head=3][bold]STRUCTURAL CHECKS[/bold][/head]
 ( ) Walls properly aligned and reinforced.
-( ) Floors plated, sealed, and pressure‑safe.
+( ) Floors plated, sealed, and pressure-safe.
 ( ) No exposed girders or unsecured plating.
 ( ) Firelocks present and functional.
 ( ) Area free of debris, tools, and hazards.
 ─────────────────────────────────────────
 [head=3][bold]POWER & ELECTRICAL CHECKS[/bold][/head]
 ( ) APC installed and charging.
-( ) Wiring intact, insulated, and color‑correct.
+( ) Wiring intact, insulated, and color-correct.
 ( ) No power loops or shorts detected.
 ( ) SMES/engine load unaffected by changes.
 ─────────────────────────────────────────
 [head=3][bold]ATMOSPHERICS CHECKS[/bold][/head]
 ( ) Sufficient airflow in area.
-( ) Pipes connected and pressure‑stable.
+( ) Pipes connected and pressure-stable.
 ( ) No harmful gases routed to distro.
-( ) Air alarms functional and default‑configured.
+( ) Air alarms functional and default-configured.
 ( ) Vent/scrubber network intact.
 ─────────────────────────────────────────
 [head=3][bold]ENGINE & HAZARD PROXIMITY CHECKS[/bold][/head]
@@ -50,6 +50,6 @@
 
 [italic]Write here if needed.[/italic]
 ─────────────────────────────────────────
-[italic]Engineering personnel must ensure all modifications comply with SOP and Building Code 3‑E. Nanotrasen appreciates your continued efforts to prevent catastrophic structural failure.[/italic]
+[italic]Engineering personnel must ensure all modifications comply with SOP and Building Code 3-E. Nanotrasen appreciates your continued efforts to prevent catastrophic structural failure.[/italic]
 
                                         [bold]- SIGN BELOW -[/bold]

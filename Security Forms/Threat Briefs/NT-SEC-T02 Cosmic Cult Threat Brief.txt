@@ -9,17 +9,17 @@
                            [bold]NANOTRASEN CORPORATION
                SECURITY DEPARTMENT - SPACE STATION 14[/color][/bold]
 ─────────────────────────────────────────
-[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 – EYES ONLY[/color][/bold]
+[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 - EYES ONLY[/color][/bold]
 ─────────────────────────────────────────
 [head=3][bold]THREAT OVERVIEW[/bold][/head]
-The Cosmic Cult is a conversion‑based extremist group devoted to extra‑dimensional intelligences collectively referred to as “the Beyond.” Cultists siphon a metaphysical resource known as *Entropy* from living crew, using it to empower a central structure called the *Monument*. Once fully empowered, the cult can perform catastrophic rituals capable of destabilizing the station, subverting artificial intelligence, or summoning large‑scale anomalies.
+The Cosmic Cult is a conversion-based extremist group devoted to extra-dimensional intelligences collectively referred to as “the Beyond.” Cultists siphon a metaphysical resource known as *Entropy* from living crew, using it to empower a central structure called the *Monument*. Once fully empowered, the cult can perform catastrophic rituals capable of destabilizing the station, subverting artificial intelligence, or summoning large-scale anomalies.
 
 Their doctrine emphasizes inevitability, fatalism, and the “gentle ending” of all things. Cultists are highly coordinated, share progress collectively, and grow exponentially more dangerous as their Monument gains power.
 ─────────────────────────────────────────
 [head=3][bold]IDENTIFICATION MARKERS[/bold][/head]
 [bullet] References to “the Beyond,” “the Veil,” “the Signal,” or “Entropy”.
 [bullet] Possession of runes, glyphs, or ritual markings.
-[bullet] Trance‑like behavior, dissociation, or sudden ideological shifts.
+[bullet] Trance-like behavior, dissociation, or sudden ideological shifts.
 [bullet] Unexplained health decay in crew following close contact.
 [bullet] Strange structures or symbols appearing in maintenance or secluded areas.
 ─────────────────────────────────────────
@@ -33,7 +33,7 @@ Their doctrine emphasizes inevitability, fatalism, and the “gentle ending” o
 [head=3][bold]THREAT CAPABILITIES[/bold][/head]
 
 [bold]Entropy Siphoning[/bold]  
-[bullet] Cultists drain Entropy from living crew, causing slow health decay. Entropy fuels all higher‑order rituals and Monument empowerment.
+[bullet] Cultists drain Entropy from living crew, causing slow health decay. Entropy fuels all higher-order rituals and Monument empowerment.
 ─────────────────────────────────────────
 [bold]Conversion Rituals[/bold]  
 [bullet] Once the Monument is constructed, cultists can scribe glyphs to forcibly convert crew.  
@@ -45,7 +45,7 @@ Their doctrine emphasizes inevitability, fatalism, and the “gentle ending” o
 [bold]Vacuous Chantries[/bold]  
 [bullet] Empowered cultists can trap cyborgs inside a Chantry, initiating transformation into an *Entropic Colossus*.  
 [bullet] Chantries trigger stationwide alerts and must be destroyed to free the victim.  
-[bullet] A completed Colossus is a severe station‑level threat.
+[bullet] A completed Colossus is a severe station-level threat.
 ─────────────────────────────────────────
 [bold]Malign Law (AI Corruption)[/bold]  
 [bullet] Cultists can overwrite the Station AI’s laws through unknown means.  
@@ -56,18 +56,18 @@ Their doctrine emphasizes inevitability, fatalism, and the “gentle ending” o
 [bullet] Vacuous Spires rapidly consume local atmosphere and generate additional Entropy motes.
 ─────────────────────────────────────────
 [bold]Final Ritual (“Ushering the End”)[/bold]  
-[bullet] Once the Monument is fully empowered, the cult can perform a catastrophic ritual intended to summon an extra‑dimensional entity and destroy the station.
+[bullet] Once the Monument is fully empowered, the cult can perform a catastrophic ritual intended to summon an extra-dimensional entity and destroy the station.
 ─────────────────────────────────────────
 [head=3][bold]RECOMMENDED RESPONSE[/bold][/head]
 [bullet] Conduct sweeps of maintenance areas for glyphs, runes, and monument construction.
 [bullet] Prioritize protection AI Upload Console.
-[bullet] Detain individuals exhibiting trance‑like behavior or ritual involvement.
+[bullet] Detain individuals exhibiting trance-like behavior or ritual involvement.
 [bullet] Prevent cultists from gathering in groups.
 [bullet] Neutralize the cult before it reaches full empowerment.
 ─────────────────────────────────────────
 [head=3][bold]AUTHORIZED EQUIPMENT[/bold][/head]
 [bullet] Lethal weaponry  
-[bullet] Portable flashers and crowd‑control equipment  
+[bullet] Portable flashers and crowd-control equipment  
 [bullet] Containment Oubliette 
 ─────────────────────────────────────────
 [color=#cb0000][bold]THIS DOCUMENT MUST BE BURNED IMMEDIATELY AFTER READING.[/bold][/color]

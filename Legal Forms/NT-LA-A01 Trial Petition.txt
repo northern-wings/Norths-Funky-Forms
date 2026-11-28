@@ -7,7 +7,7 @@
                             ║░░░░██░░░████░███░║
                             ╚══════════════════╝
                           [bold]NANOTRASEN CORPORATION
-           LEGAL AFFAIRS OFFICE – SPACE STATION 14[/color][/bold]
+           LEGAL AFFAIRS OFFICE - SPACE STATION 14[/color][/bold]
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT SERVES AS [color=red]FORMAL PETITION TO A QUALIFIED JUDGE TO INITIATE A TRIAL[/color] FOR AN INDIVIDUAL ALLEGED TO HAVE COMMITTED A QUALIFYING OFFENSE UNDER NANOTRASEN CORPORATE REGULATIONS.[/bold]
 ─────────────────────────────────────────
@@ -67,6 +67,6 @@ I hereby affirm that:
 • This petition complies with Judicial Oversight Directive 88-C and Internal Affairs Protocol 4-B.
 ─────────────────────────────────────────
 [italic][color=#aaaaaa]
-I, [color=#1b67a5]the undersigned legal representative[/color], submit this petition to the Central Command Magistrate for consideration. By signing below, I acknowledge that fabrication or distortion of legal claims may result in disciplinary action under Corporate Regulation 7716(c) – Judicial Misconduct.[/color][/italic]
+I, [color=#1b67a5]the undersigned legal representative[/color], submit this petition to the Central Command Magistrate for consideration. By signing below, I acknowledge that fabrication or distortion of legal claims may result in disciplinary action under Corporate Regulation 7716(c) - Judicial Misconduct.[/color][/italic]
 
                             [bold]SIGNATURE / STAMP BELOW:[/bold]

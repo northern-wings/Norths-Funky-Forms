@@ -11,7 +11,7 @@
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT RECORDS THE TRANSFER AND INTERMENT OF REMAINS INTO MEDICAL MORGUE CUSTODY. THIS FORM IS REQUIRED FOR EACH UNRECOVERED, DECEASED, OR UNCLONED BODY. [/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – DECEDENT IDENTIFICATION[/bold][/head]
+[head=3][bold]SECTION A - DECEDENT IDENTIFICATION[/bold][/head]
 
 [bold]NAME (IF IDENTIFIED):[/bold]  
 [bold]POSITION / DEPARTMENT:[/bold]  
@@ -20,7 +20,7 @@
 ( ) ID CONFIRMED  
 ( ) ID UNCONFIRMED / UNKNOWN
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – DEATH INFORMATION[/bold][/head]
+[head=3][bold]SECTION B - DEATH INFORMATION[/bold][/head]
 
 [bold]TIME OF DEATH:[/bold]  
 [bold]LOCATION OF DEATH:[/bold]  
@@ -32,7 +32,7 @@
 ( ) ENVIRONMENTAL  
 ( ) UNKNOWN / PENDING REVIEW
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – BODY CONDITION[/bold][/head]
+[head=3][bold]SECTION C - BODY CONDITION[/bold][/head]
 
 [bold]PHYSICAL STATE:[/bold]  
 ( ) INTACT  
@@ -47,7 +47,7 @@
 ( ) COGNITOHAZARD  
 ( ) NONE
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – MORGUE INTERMENT[/bold][/head]
+[head=3][bold]SECTION D - MORGUE INTERMENT[/bold][/head]
 
 [bold]MORGUE UNIT / TRAY NUMBER:[/bold]  
 [bold]TIME OF INTERMENT:[/bold]  

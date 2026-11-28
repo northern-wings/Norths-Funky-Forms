@@ -44,7 +44,7 @@
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]FOLLOW‑UP ACTIONS[/bold][/head]
+[head=3][bold]FOLLOW-UP ACTIONS[/bold][/head]
 ( ) Additional medical staff requested.
 ( ) Multiple transports initiated.
 ( ) Morgue notified.

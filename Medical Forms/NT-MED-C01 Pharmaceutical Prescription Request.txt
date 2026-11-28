@@ -11,7 +11,7 @@
 ─────────────────────────────────────────
 [bold]THIS DOCUMENT AUTHORIZES THE PREPARATION AND DISPENSING OF CONTROLLED OR REGULATED PHARMACEUTICALS BY CHEMISTRY PERSONNEL.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – PATIENT / RECIPIENT INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - PATIENT / RECIPIENT INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / DEPARTMENT:[/bold]  
@@ -20,7 +20,7 @@
 ( ) SELF  
 ( ) THIRD-PARTY REQUEST (specify): ___________
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – PRESCRIPTION DETAILS[/bold][/head]
+[head=3][bold]SECTION B - PRESCRIPTION DETAILS[/bold][/head]
 [italic][color=#aaaaaa]To be completed by Medical personnel or authorized requester.[/color][/italic]
 
 [bold]REQUESTED MEDICATION:[/bold]  
@@ -36,7 +36,7 @@
 [italic]Notes (optional):[/italic]  
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – AUTHORIZATION[/bold][/head]
+[head=3][bold]SECTION C - AUTHORIZATION[/bold][/head]
 
 ( ) MEDICAL AUTHORIZATION PROVIDED  
 ( ) CHEMISTRY-ISSUED REQUEST 
@@ -45,7 +45,7 @@
 [bold]AUTHORIZING NAME:[/bold]  
 [bold]ROLE / DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – CHEMISTRY USE[/bold][/head]
+[head=3][bold]SECTION D - CHEMISTRY USE[/bold][/head]
 [italic][color=#aaaaaa]Completed by Chemistry personnel.[/color][/italic]
 
 ( ) PRESCRIPTION ACCEPTED  

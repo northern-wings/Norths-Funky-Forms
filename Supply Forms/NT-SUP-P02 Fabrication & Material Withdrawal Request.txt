@@ -34,7 +34,7 @@
 [head=3][bold]SECTION C: RESTRICTION REVIEW[/bold][/head]
 [bold]ARE ANY ITEMS RESTRICTED / MINOR CONTRABAND?[/bold]
 ( ) No  
-( ) Yes — QM or HoS authorization required
+( ) Yes - QM or HoS authorization required
 
 If YES, provide justification:
 ─────────────────────────────────────────

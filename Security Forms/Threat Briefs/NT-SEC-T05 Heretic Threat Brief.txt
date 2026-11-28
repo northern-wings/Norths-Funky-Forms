@@ -9,10 +9,10 @@
                            [bold]NANOTRASEN CORPORATION
                SECURITY DEPARTMENT - SPACE STATION 14[/color][/bold]
 ─────────────────────────────────────────
-[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 – EYES ONLY[/color][/bold]
+[bold]CLASSIFICATION: [color=#cb0000]LEVEL 4 - EYES ONLY[/color][/bold]
 ─────────────────────────────────────────
 [head=3][bold]THREAT OVERVIEW[/bold][/head]
-Heretics are solitary occult practitioners who form pacts with extra‑dimensional entities known as patrons. Unlike cults, heretics do not recruit followers or build communal structures. Their power is personal, ritualistic, and highly variable depending on the patron they serve. Heretics operate covertly, gathering occult resources, performing rites, and hunting specific targets to fuel their ascension.
+Heretics are solitary occult practitioners who form pacts with extra-dimensional entities known as patrons. Unlike cults, heretics do not recruit followers or build communal structures. Their power is personal, ritualistic, and highly variable depending on the patron they serve. Heretics operate covertly, gathering occult resources, performing rites, and hunting specific targets to fuel their ascension.
 
 Heretics are unpredictable, extremely dangerous in close quarters, and capable of inflicting severe biological, spatial, or psychological harm.
 ─────────────────────────────────────────
@@ -20,7 +20,7 @@ Heretics are unpredictable, extremely dangerous in close quarters, and capable o
 [bullet] Strange symbols, sigils, or occult markings appearing in maintenance.  
 [bullet] Victims found with ritual wounds, branded flesh, or missing organs.  
 [bullet] Unusual books, knives, or artifacts of unknown origin.  
-[bullet] Individuals exhibiting trance‑like focus or muttering ritual phrases.
+[bullet] Individuals exhibiting trance-like focus or muttering ritual phrases.
 [bullet] Sudden disappearances followed by anomalous activity.
 ─────────────────────────────────────────
 [head=3][bold]BEHAVIORAL PROFILE[/bold][/head]
@@ -32,7 +32,7 @@ Heretics are unpredictable, extremely dangerous in close quarters, and capable o
 ─────────────────────────────────────────
 [head=3][bold]THREAT CAPABILITIES[/bold][/head]
 
-[bold]Patron‑Granted Abilities[/bold]  
+[bold]Patron-Granted Abilities[/bold]  
 [bullet] Powers vary by Patron: flesh manipulation, spatial distortion, shadow movement, or psychic assault.
 
 [bold]Ritual Progression[/bold]  
@@ -45,21 +45,21 @@ Heretics are unpredictable, extremely dangerous in close quarters, and capable o
 [bullet] Capable of vanishing, relocating, or creating illusions to evade capture.
 
 [bold]Ascension Events[/bold]  
-[bullet] Fully empowered heretics may undergo transformation into a Patron‑aligned anomaly.
+[bullet] Fully empowered heretics may undergo transformation into a Patron-aligned anomaly.
 
 [bullet][bold]NOTICE:[/bold] The Containment Oubliette is partially effective on heretics. While it can restrain the subject, patron influence may persist. Oubliettes can be manufactured by the science department under restricted protocols or obtained via the anomalous containment procedures crate from cargo.
 ─────────────────────────────────────────
 [head=3][bold]RECOMMENDED RESPONSE[/bold][/head]
 [bullet] Sweep maintenance for sigils, ritual sites, and occult tools.  
-[bullet] Protect high‑value personnel who may be marked for sacrifice.  
+[bullet] Protect high-value personnel who may be marked for sacrifice.  
 [bullet] Maintain squad cohesion; avoid solo patrols.  
-[bullet] Engage at range whenever possible; avoid close‑quarters combat.  
+[bullet] Engage at range whenever possible; avoid close-quarters combat.  
 [bullet] Interrupt rituals immediately to prevent heretic progression.  
 [bullet] Detain suspects carrying occult artifacts or exhibiting ritual behavior.
 ─────────────────────────────────────────
 [head=3][bold]AUTHORIZED EQUIPMENT[/bold][/head]
 [bullet] Lethal weaponry.  
-[bullet] Flashbangs and crowd‑control tools.  
+[bullet] Flashbangs and crowd-control tools.  
 [bullet] Portable floodlights for ritual disruption.  
 [bullet] Containment Oubliette (limited effectiveness).  
 ─────────────────────────────────────────

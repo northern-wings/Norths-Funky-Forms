@@ -1,4 +1,4 @@
-# NT‑CC‑E01 Execution Sanction Request
+# NT-CC-E01 Execution Sanction Request
      [color=#7e1010]                       ╔══════════════════╗
                             ║███░███░░░░██░░░░░║
                             ║░██░████░░░██░░░░░║
@@ -37,10 +37,10 @@
 [head=3][bold]RISK ASSESSMENT[/bold][/head]
 
 [bold]Threat Level:[/bold]  
-( ) Moderate – Containment Unstable  
-( ) Severe – Personnel Harm Likely  
-( ) Critical – Stationwide Threat  
-( ) Extreme – Reality Integrity Risk
+( ) Moderate - Containment Unstable  
+( ) Severe - Personnel Harm Likely  
+( ) Critical - Stationwide Threat  
+( ) Extreme - Reality Integrity Risk
 
 [bold]Cognitive Stability Assessment:[/bold]  
 ( ) Responsive  
@@ -51,7 +51,7 @@
 [head=3][bold]REQUESTING OFFICER DECLARATION[/bold][/head]
 I hereby submit this request for Execution Sanction on the grounds that the subject poses a continuing and unacceptable threat to NanoTrasen personnel, assets, research integrity, operational stability, or broader interstellar corporate interests.
 
-I acknowledge that once approved, this sanction is non-reversible, non-appealable, and must be carried out in accordance with Security Protocol §12-G (“Humane Termination Procedures”) or Protocol §12-X (“Non‑Humane Procedures”), as deemed appropriate by Central Command.
+I acknowledge that once approved, this sanction is non-reversible, non-appealable, and must be carried out in accordance with Security Protocol §12-G (“Humane Termination Procedures”) or Protocol §12-X (“Non-Humane Procedures”), as deemed appropriate by Central Command.
 ─────────────────────────────────────────
 [italic]Upon approval, Security is authorized to enact termination by any method that ensures operational stability and prevents further contamination, harm, or informational leakage. Disposal of biological or mechanical remains shall follow Biohazard Containment Regulation 9-K.[/italic]
 

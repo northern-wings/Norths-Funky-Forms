@@ -11,25 +11,25 @@
 ─────────────────────────────────────────
 [bold]THIS FORM RECORDS A FORMAL APOLOGY OFFERED TO SPACE STATION 14 AS A CORPORATE ASSET.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – CREW MEMBER[/bold][/head]
+[head=3][bold]SECTION A - CREW MEMBER[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]  
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – APOLOGY STATEMENT[/bold][/head]
+[head=3][bold]SECTION B - APOLOGY STATEMENT[/bold][/head]
 [italic][color=#aaaaaa]Address the station respectfully.[/color][/italic]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – SCOPE OF APOLOGY[/bold][/head]
+[head=3][bold]SECTION C - SCOPE OF APOLOGY[/bold][/head]
 
 ( ) DAMAGE  
 ( ) INCONVENIENCE  
 ( ) EMBARRASSMENT  
 ( ) UNSPECIFIED INCIDENT
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – ACKNOWLEDGEMENT[/bold][/head]
+[head=3][bold]SECTION D - ACKNOWLEDGEMENT[/bold][/head]
 [italic][color=#aaaaaa]I understand this apology will be filed, archived, and is not expected to be read.[/color][/italic]
 
 ( ) ACKNOWLEDGED  

@@ -40,7 +40,7 @@
 
 [head=3][bold]As such, the Supply Department cannot and will not process this purchase at this time, nor at any time in the foreseeable future.[/bold][/head]
 
-Should you believe this denial to be in error, you may file a formal appeal using Form NT-CR-A44 (“Appeal for Reconsideration of Rejected Supply Request”). Please allow up to 6–8 business cycles for review. Completion of the appeals process does not guarantee reconsideration.
+Should you believe this denial to be in error, you may file a formal appeal using Form NT-CR-A44 (“Appeal for Reconsideration of Rejected Supply Request”). Please allow up to 6-8 business cycles for review. Completion of the appeals process does not guarantee reconsideration.
 ─────────────────────────────────────────
 [italic][color=#aaaaaa] I, [color=#1b67a5]the undersigned Supply Department representative[/color], affirm that this denial is issued in accordance with Nanotrasen Policy 12-B, Procurement Safeguard 7-J, and Common Sense Regulation 1-A. This request will not be fulfilled. Please do not ask again.[/color][/italic]
 

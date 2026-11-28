@@ -11,13 +11,13 @@
 ─────────────────────────────────────────
 [bold]THIS FORM DOCUMENTS FORMAL PERSONNEL WARNINGS FOR MISCONDUCT OR PERFORMANCE ISSUES.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – CREW MEMBER[/bold][/head]
+[head=3][bold]SECTION A - CREW MEMBER[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]JOB / ROLE:[/bold]  
 [bold]DEPARTMENT:[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – REASON FOR WARNING[/bold][/head]
+[head=3][bold]SECTION B - REASON FOR WARNING[/bold][/head]
 
 ( ) INSUBORDINATION  
 ( ) UNPROFESSIONAL CONDUCT  
@@ -26,7 +26,7 @@
 ( ) OTHER  
 
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – DESCRIPTION[/bold][/head]
+[head=3][bold]SECTION C - DESCRIPTION[/bold][/head]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────

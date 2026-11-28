@@ -11,7 +11,7 @@
 ─────────────────────────────────────────
 [bold]THIS RECORD DOCUMENTS A PSYCHOLOGICAL EVALUATION FOR WELLNESS, RISK ASSESSMENT, OR FITNESS FOR DUTY PURPOSES.[/bold]
 ─────────────────────────────────────────
-[head=3][bold]SECTION A – SUBJECT INFORMATION[/bold][/head]
+[head=3][bold]SECTION A - SUBJECT INFORMATION[/bold][/head]
 
 [bold]NAME:[/bold]  
 [bold]POISTION / DEPARTMENT:[/bold]  
@@ -21,7 +21,7 @@
 ( ) POST-INCIDENT  
 ( ) POST-CLONING
 ─────────────────────────────────────────
-[head=3][bold]SECTION B – OBSERVED PRESENTATION[/bold][/head]
+[head=3][bold]SECTION B - OBSERVED PRESENTATION[/bold][/head]
 
 [bold]AFFECT & BEHAVIOR[/bold]  
 ( ) BASELINE  
@@ -35,12 +35,12 @@
 ( ) IMPAIRED  
 ( ) DISORIENTED
 ─────────────────────────────────────────
-[head=3][bold]SECTION C – PSYCHOLOGICAL ASSESSMENT[/bold][/head]
+[head=3][bold]SECTION C - PSYCHOLOGICAL ASSESSMENT[/bold][/head]
 [italic][color=#aaaaaa]Observational summary only.[/color][/italic]
 
 [italic]Write here.[/italic]
 ─────────────────────────────────────────
-[head=3][bold]SECTION D – RECOMMENDATIONS[/bold][/head]
+[head=3][bold]SECTION D - RECOMMENDATIONS[/bold][/head]
 
 ( ) NO ACTION REQUIRED  
 ( ) FOLLOW-UP SESSION  
